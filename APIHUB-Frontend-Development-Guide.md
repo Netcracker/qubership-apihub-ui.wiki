@@ -53,7 +53,7 @@ Version for a package in a `main` branch is set to release version (e.g. `2.10.0
 
 Versions for packages from development branches will have both release part (e.g. `2.10.1`) and [pre-release suffix](https://semver.org/#spec-item-9). Base release part in develop branch is assigned by release manager during release. Pre-release suffix is added automatically by CI process during build.  You do not need to add or modify pre-release suffix in development branches manually.
 
-When package version is published from some branch, it will have corresponding [NPM dist-tag](https://docs.npmjs.com/cli/v11/commands/npm-dist-tag#purpose) assigned automatically. These should be used to specify dependencies between packages in development branches. See details in [Cross-cutting feature development](Cross-cutting feature development)
+When package version is published from some branch, it will have corresponding [NPM dist-tag](https://docs.npmjs.com/cli/v11/commands/npm-dist-tag#purpose) assigned automatically. These should be used to specify dependencies between packages in development branches. See details in [Cross-cutting feature development](#cross-cutting-feature-development)
 
 | Branch | Version Example | NPM Dist Tag|
 |--|--|--|
@@ -66,7 +66,7 @@ When package version is published from some branch, it will have corresponding [
 Use [Conventional Commits](https://www.conventionalcommits.org/) conventions for commit messages and PR titles.
 
 ## Running APIHUB locally
-There's a Docker Compose file that allows to [run APIHUB locally](https://github.com/Netcracker/qubership-apihub/tree/main/docker-compose) from Docker images. 
+There's a Docker Compose file that allows to [run APIHUB locally](https://github.com/Netcracker/qubership-apihub/tree/main/docker-compose/apihub-generic) from Docker images. 
 
 Release Docker images are published with tags corresponding to version (e.g. `2.9.0`) or you could use one of Docker image tags for development branches:
 
