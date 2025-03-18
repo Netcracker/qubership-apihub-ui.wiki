@@ -129,6 +129,7 @@ See [ui-tests](https://github.com/Netcracker/qubership-apihub-ui-tests) for the 
 
 
 ## Architecture
+[APIHUB frontend repositories list](https://github.com/search?q=org%3ANetcracker%20topic%3Aapihub%20topic%3Afrontend&type=repositories)
 ### Auxiliary components
 ### API Specification Processing Stack
 ### API Specification Rendering Stack
