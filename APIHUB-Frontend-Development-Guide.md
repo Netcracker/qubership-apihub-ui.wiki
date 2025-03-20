@@ -123,7 +123,11 @@ Note, that you need to setup WSL with Podman Desktop in order to be able to run 
 ### End to end testing
 We use Playwright for E2E testing.
 
-See [ui-tests](https://github.com/Netcracker/qubership-apihub-ui-tests) for the instructions how to run Playwright tests.
+E2E tests are run automatically for Pull Requests in [UI](https://github.com/Netcracker/qubership-apihub-ui) repository. If E2E tests failed, you can download reports from run artefacts to understand what went wrong.
+
+You can run E2E tests manually on any APIHUB Docker images available in GitHub Packages repository via workflow in [qubership-apihub](https://github.com/Netcracker/qubership-apihub/actions/workflows/run-e2e-tests.yml) repository.
+
+If you want to run Playwright tests locally on you PC- see instructions in [ui-tests](https://github.com/Netcracker/qubership-apihub-ui-tests).
 ## Setup WSL with Podman Desktop
 `<TBD>`, move from https://github.com/Netcracker/qubership-apihub/issues/36
 
