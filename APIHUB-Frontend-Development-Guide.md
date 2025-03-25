@@ -1,6 +1,8 @@
 `DRAFT`
 ## Main Scenarios
 ### Initial setup
+We use Node.js version 20, make sure you have appropriate version installed.
+
 Setup [GitHub NPM registry](#github-npm--registry).
 
 Learn how to [run APIHUB locally](#running-apihub-locally)
