@@ -246,7 +246,7 @@ If you want to run Playwright tests locally on you PC- see instructions in [ui-t
 ## Cross-cutting feature development
 ### Branch naming
 
-When doing cross-cutting feature development, use the same branch names in all related repositories, e.g. `feature/my-feature` or `bugfix/my-bugfix`. It simplifies managing a set of related changes across different repositories and is required to us (future) automation scripts.
+When doing cross-cutting feature development, use the same branch names in all related repositories, e.g. `feature/my-feature` or `bugfix/my-bugfix`. It simplifies managing a set of related changes across different repositories and is required to (future) automation scripts.
 
 ### NPM link
 ### Specify dependencies
