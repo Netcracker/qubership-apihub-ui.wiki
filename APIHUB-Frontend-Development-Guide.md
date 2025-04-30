@@ -96,7 +96,7 @@ Go over components that should be released one by one in the order defined by de
 For each component
 1. (for the components after the base ones) Make sure CI has completed the build from the `release` branch you initiated previously.
 2. Initiate release for the component using `npx release-start`. When using [npm-gitflow](https://github.com/Netcracker/qubership-apihub-npm-gitflow), dependencies to `dev` dist-tag version will be automatically replaced with dependencies to `next` dist-tag version.
-> Pro tip: if you have a large number of components to release- start with chain leading to the [ui](https://github.com/Netcracker/qubership-apihub-ui) component. While [api-doc-viewer](https://github.com/Netcracker/qubership-apihub-api-doc-viewer) and [apispec-view](https://github.com/Netcracker/qubership-apihub-apispec-view) are building- you will be able to release components in a chain leading to [build-task-consumer](https://github.com/Netcracker/qubership-apihub-build-task-consumer) in parallel.
+> **Pro tip:** if you have a large number of components to release- start with chain leading to the [ui](https://github.com/Netcracker/qubership-apihub-ui) component. While [api-doc-viewer](https://github.com/Netcracker/qubership-apihub-api-doc-viewer) and [apispec-view](https://github.com/Netcracker/qubership-apihub-apispec-view) are building- you will be able to release components in a chain leading to [build-task-consumer](https://github.com/Netcracker/qubership-apihub-build-task-consumer) in parallel.
 
 After completing this phase, you should have a `release` branch for each component you are releasing, corresponding package versions published with `next` dist-tag and eventually Docker images with tag `next` for the [ui](https://github.com/Netcracker/qubership-apihub-ui) and [build-task-consumer](https://github.com/Netcracker/qubership-apihub-build-task-consumer).
 
@@ -112,7 +112,7 @@ Use `lerna` to set version for components which use `lerna` (these are [apispec-
 ```
 npx lerna version <version> --no-git-tag-version --no-private --no-push --yes
 ```
-> Pro tip: review the changes since the last release before initiating release for the component and you can assign version during release start `npx release-start <version>`
+> **Pro tip:** review the changes since the last release before initiating release for the component and you can assign version during release start `npx release-start <version>`
 
 #### Applying fixes during release
 
