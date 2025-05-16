@@ -167,7 +167,14 @@ Hotfix process is the same as release with the exception that it happens in `hot
 
 Use `npx hotfix-start` and `npx hotfix-finish` [npm-gitflow](https://github.com/Netcracker/qubership-apihub-npm-gitflow) commands to prepare hotfix.
 
-## git messages conventions
+## Issues and PRs
+
+### Pull Requests
+[Link PR to issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue) in a dedicated section. Do not just mention PR in a comment.
+
+Create single PR per component per issue. I.e. if an issue requires changes to several components- it is OK to create PR for each component and link them to single issue, but do not create several different branches/PRs for the same component.
+
+### git messages conventions
 Use [Conventional Commits](https://www.conventionalcommits.org/) conventions for commit messages and PR titles.
 
 ## Running APIHUB locally
@@ -262,11 +269,9 @@ Use `update-lock-file` NPM script to get up to date versions for dependencies wi
 
 CI process updates these dependencies automatically during components build from development branches.
 
-Changes to lock file for components with scope `@netcracker` are commited only during [Release finish](#release-finish) step of the release process. 
+> **Do not** commit lock file changes for components with scope `@netcracker` and NPM dist-tag dependencies in development branches- it does not make sense (by nature, dependencies to dist-tag versions should always be updated in development branches), and only creates potential merges conflicts.
 
-> **Do not** commit lock file changes for components with scope `@netcracker` to development branches- it does not make sense (by nature, dependencies to dist-tag versions should always be updated in development branches), and only creates potential merges conflicts.
-
-Lock file changes due to updates of other 3rd party libraries (not `@netcracker` scoped) could and should be commited in development branches.
+Lock file changes due to updates to release versions of dependencies (both `@netcracker` scoped and other 3rd-party libraries) could and should be commited in development branches. Changes to lock file due to updates to releases version for components with scope `@netcracker` are usually commited during [Release finish](#release-finish) step of the release process. 
 
 ## Code Style
 ## Linting
