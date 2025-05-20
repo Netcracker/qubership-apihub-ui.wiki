@@ -106,11 +106,11 @@ Review the changes since the last release. Decide what version part should be in
 
 Use `npm` to set version for component which do not use `lerna`
 ```
-npm version <version> --no-git-tag-version
+npm version <version> --allow-same-version --no-git-tag-version
 ```
 Use `lerna` to set version for components which use `lerna` (these are [apispec-view](https://github.com/Netcracker/qubership-apihub-apispec-view) and [ui](https://github.com/Netcracker/qubership-apihub-ui))
 ```
-npx lerna version <version> --no-git-tag-version --no-private --no-push --yes
+npx lerna version <version> --force-publish --no-git-tag-version --no-private --no-push --yes
 ```
 > **Pro tip:** review the changes since the last release before initiating release for the component and you can assign version during release start `npx release-start <version>`
 
