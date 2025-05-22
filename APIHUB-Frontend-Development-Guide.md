@@ -3,6 +3,8 @@
 ### Initial setup
 Ask your team lead to provide access to appropriate repositories on GitHub.
 
+Set up git to use this [Git config](#git-config).
+
 We use Node.js version 20, make sure you have appropriate version installed.
 
 Setup [GitHub NPM registry](#github-npm--registry).
@@ -166,6 +168,14 @@ If any of the [npm-gitflow](https://github.com/Netcracker/qubership-apihub-npm-g
 Hotfix process is the same as release with the exception that it happens in `hotfix` branch, is initiated from `main` branch and corresponding versions/Docker images are labeled with `hotfix` tag. See [Release process](#release-process) description.
 
 Use `npx hotfix-start` and `npx hotfix-finish` [npm-gitflow](https://github.com/Netcracker/qubership-apihub-npm-gitflow) commands to prepare hotfix.
+
+## Git config
+
+```
+git config --global core.autocrlf false
+git config --global core.longpaths true
+git config --global pull.rebase merges
+```
 
 ## Issues and PRs
 
