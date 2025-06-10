@@ -110,7 +110,7 @@ Use `npm` to set version for component which do not use `lerna`
 ```
 npm version <version> --allow-same-version --no-git-tag-version
 ```
-Use `lerna` to set version for components which use `lerna` (these are [apispec-view](https://github.com/Netcracker/qubership-apihub-apispec-view) and [ui](https://github.com/Netcracker/qubership-apihub-ui))
+Use `lerna` to set version for components which use `lerna` (these are [api-doc-viewer](https://github.com/Netcracker/qubership-apihub-api-doc-viewer), [apispec-view](https://github.com/Netcracker/qubership-apihub-apispec-view) and [ui](https://github.com/Netcracker/qubership-apihub-ui))
 ```
 npx lerna version <version> --force-publish --no-git-tag-version --no-private --no-push --yes
 ```
