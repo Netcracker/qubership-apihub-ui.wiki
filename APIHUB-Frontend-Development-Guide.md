@@ -82,7 +82,7 @@ We are using [Gitflow branching model](https://nvie.com/posts/a-successful-git-b
 
 APIHUB frontend consists of a number of dependent components. It is convenient to use [dependencies diagram](https://gist.github.com/b41ex/5575cff3b11aed1023d0d71f7b735441) to determine order in which components should be released.
 
-Instruction below assumes the use of [npm-gitflow](https://github.com/Netcracker/qubership-apihub-npm-gitflow) scripts `release-start` and `release-finish` during release.
+Instruction below assumes the use of [npm-gitflow](https://github.com/Netcracker/qubership-apihub-npm-gitflow) scripts `release-start` and `release-finish` during release. You need to install dependencies in each repository using `npm ci` so that these scripts are available.
 
 Release is initiated from the `develop` branch.
 
