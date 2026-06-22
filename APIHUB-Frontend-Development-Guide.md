@@ -5,7 +5,7 @@ Ask your team lead to provide access to appropriate repositories on GitHub.
 
 Set up git to use this [Git config](#git-config).
 
-We use Node.js version 20, make sure you have appropriate version installed.
+We use Node.js version 24, make sure you have appropriate version installed.
 
 Setup [GitHub NPM registry](#github-npm--registry).
 
